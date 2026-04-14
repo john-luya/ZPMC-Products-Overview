@@ -592,6 +592,235 @@ footer .warn {
   font-size: 13px;
 }
 
+/* ── CHAIN BLOCKS ── */
+.chain-block {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 28px 28px 20px;
+  margin-bottom: 24px;
+}
+
+.chain-block-highlight {
+  background: var(--blue-soft);
+  border-color: var(--navy-mid);
+}
+
+.chain-label {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.chain-num {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 0.15em;
+  background: var(--red-light);
+  color: var(--red);
+  padding: 5px 10px;
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+
+.chain-title {
+  font-family: 'Noto Serif SC', serif;
+  font-weight: 700;
+  font-size: 18px;
+  color: var(--navy);
+  line-height: 1.3;
+}
+
+.chain-sub {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-top: 3px;
+}
+
+.chain-flow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.chain-flow-v {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 6px;
+  flex-wrap: nowrap;
+}
+
+.chain-node {
+  border-radius: 5px;
+  padding: 12px 14px;
+  min-width: 110px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.node-icon { font-size: 18px; margin-bottom: 5px; }
+
+.node-name {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 0.03em;
+  line-height: 1.3;
+  margin-bottom: 4px;
+}
+
+.node-tag {
+  font-size: 11px;
+  opacity: 0.75;
+  line-height: 1.3;
+}
+
+.node-red    { background: #fef0f0; border: 1px solid #f5c0c0; color: #7a1010; }
+.node-navy   { background: var(--blue-soft); border: 1px solid #b8cce4; color: var(--navy); }
+.node-blue   { background: #e8f4fb; border: 1px solid #a8d4ed; color: #0d4a6e; }
+.node-gold   { background: var(--gold-light); border: 1px solid #e0c870; color: #5a3e00; }
+.node-muted  { background: #f0f0f0; border: 1px solid #d8d8d8; color: #666; }
+
+.chain-arrow {
+  font-size: 20px;
+  color: var(--text-muted);
+  flex-shrink: 0;
+  padding: 0 2px;
+}
+
+.chain-arrow-v {
+  text-align: center;
+  padding: 2px 0;
+  font-size: 18px;
+}
+
+.chain-insight {
+  background: white;
+  border-left: 3px solid var(--gold);
+  padding: 12px 16px;
+  font-size: 14px;
+  color: var(--text-mid);
+  line-height: 1.8;
+  border-radius: 0 4px 4px 0;
+}
+
+.insight-label {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-right: 8px;
+}
+
+/* ── SPLIT FLOW (offshore) ── */
+.chain-flow-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 680px) {
+  .chain-flow-split { grid-template-columns: 1fr; }
+}
+
+.chain-branch {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  padding: 16px;
+}
+
+.branch-title {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--navy-mid);
+  margin-bottom: 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border-soft);
+}
+
+/* ── INTEGRATION GRID ── */
+.integration-grid {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 0;
+}
+
+.int-item {
+  flex: 1;
+  min-width: 180px;
+}
+
+.int-label {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--navy-mid);
+  margin-bottom: 10px;
+}
+
+.int-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.int-tag {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 3px;
+  background: white;
+  border: 1px solid var(--border);
+  color: var(--navy);
+  white-space: nowrap;
+}
+
+.int-tag-navy {
+  background: var(--navy);
+  color: white;
+  border-color: var(--navy);
+}
+
+.int-arrow-h {
+  font-size: 28px;
+  color: var(--red);
+  font-weight: 700;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.int-result {
+  background: white;
+  border: 2px solid var(--navy);
+  border-radius: 5px;
+  padding: 16px;
+  min-width: 200px;
+}
+
+.int-desc {
+  font-size: 13.5px;
+  color: var(--text-mid);
+  line-height: 1.8;
+}
+
 /* ── FADE IN ── */
 .fi { opacity: 0; transform: translateY(14px); transition: opacity 0.5s ease, transform 0.5s ease; }
 .fi.v { opacity: 1; transform: translateY(0); }
@@ -629,6 +858,7 @@ footer .warn {
   <a href="#hinterland">内河/铁路</a>
   <a href="#offshore">海工</a>
   <a href="#auto">自动化码头</a>
+  <a href="#relations">产品关联</a>
   <a href="#sources">参考来源</a>
 </nav>
 
@@ -1100,6 +1330,265 @@ footer .warn {
       </ul></div>
     </div>
   </div>
+</section>
+
+<!-- 08 产品关联 -->
+<section id="relations" style="background:var(--bg2);">
+  <div class="sec-header fi">
+    <span class="sec-num">08</span>
+    <div class="sec-meta">
+      <p class="sec-tag">Product Relationships · Value Chains</p>
+      <h2 class="sec-title">产品关联与作业链</h2>
+      <p class="sec-desc">ZPMC各产品线并非孤立存在，而是围绕"货物从船到陆地的完整旅程"高度互补，构成四条核心作业链与一个集成层。</p>
+    </div>
+  </div>
+
+  <!-- Chain 1: Container Terminal -->
+  <div class="chain-block fi">
+    <div class="chain-label">
+      <span class="chain-num">01</span>
+      <div>
+        <div class="chain-title">集装箱码头链</div>
+        <div class="chain-sub">最核心 · 产品关联最密集</div>
+      </div>
+    </div>
+    <div class="chain-flow">
+      <div class="chain-node node-blue">
+        <div class="node-icon">🚢</div>
+        <div class="node-name">船舶靠泊</div>
+      </div>
+      <div class="chain-arrow">→</div>
+      <div class="chain-node node-red">
+        <div class="node-icon">🏗</div>
+        <div class="node-name">岸桥 STS</div>
+        <div class="node-tag">从船上卸箱/装箱</div>
+      </div>
+      <div class="chain-arrow">→</div>
+      <div class="chain-node node-gold">
+        <div class="node-icon">🚛</div>
+        <div class="node-name">AGV / IGV<br>跨运车 SC</div>
+        <div class="node-tag">水平运输</div>
+      </div>
+      <div class="chain-arrow">→</div>
+      <div class="chain-node node-red">
+        <div class="node-icon">⊞</div>
+        <div class="node-name">场桥<br>RTG / ASC / ARMG</div>
+        <div class="node-tag">堆场堆叠管理</div>
+      </div>
+      <div class="chain-arrow">→</div>
+      <div class="chain-node node-navy">
+        <div class="node-icon">🚚</div>
+        <div class="node-name">集卡出港 /<br>铁路提箱</div>
+      </div>
+      <div class="chain-arrow">→</div>
+      <div class="chain-node node-blue">
+        <div class="node-icon">🚆</div>
+        <div class="node-name">铁路轨道吊<br>RMGC</div>
+        <div class="node-tag">装上火车</div>
+      </div>
+    </div>
+    <div class="chain-insight">
+      <span class="insight-label">关键洞察</span>
+      岸桥作业效率决定AGV/跨运车调度密度，进而决定场桥吞吐压力——三者必须速率匹配，否则某个环节成为瓶颈。洋山四期是这条链的完整体现：ZPMC提供岸桥 + ARMG + AGV全套设备，并用自研<strong>ECS系统</strong>将三者统一调度。
+    </div>
+  </div>
+
+  <!-- Chain 2: Bulk Terminal -->
+  <div class="chain-block fi">
+    <div class="chain-label">
+      <span class="chain-num">02</span>
+      <div>
+        <div class="chain-title">散货码头链</div>
+        <div class="chain-sub">线性物料流 · EPC一体化承包</div>
+      </div>
+    </div>
+    <div class="chain-flow">
+      <div class="chain-node node-blue">
+        <div class="node-icon">🚢</div>
+        <div class="node-name">散货船靠泊</div>
+      </div>
+      <div class="chain-arrow">→</div>
+      <div class="chain-node node-red">
+        <div class="node-icon">⊡</div>
+        <div class="node-name">卸船机<br>Ship Unloader</div>
+        <div class="node-tag">从船抓料</div>
+      </div>
+      <div class="chain-arrow">→</div>
+      <div class="chain-node node-muted">
+        <div class="node-icon">〰</div>
+        <div class="node-name">皮带机输送</div>
+        <div class="node-tag">第三方</div>
+      </div>
+      <div class="chain-arrow">→</div>
+      <div class="chain-node node-red">
+        <div class="node-icon">⊟</div>
+        <div class="node-name">堆料机<br>Stacker</div>
+        <div class="node-tag">堆到堆场</div>
+      </div>
+      <div class="chain-arrow">→</div>
+      <div class="chain-node node-red">
+        <div class="node-icon">◈</div>
+        <div class="node-name">取料机<br>Reclaimer</div>
+        <div class="node-tag">从堆场取料</div>
+      </div>
+      <div class="chain-arrow">→</div>
+      <div class="chain-node node-red">
+        <div class="node-icon">◉</div>
+        <div class="node-name">装船机<br>Ship Loader</div>
+        <div class="node-tag">转运出港</div>
+      </div>
+    </div>
+    <div class="chain-insight">
+      <span class="insight-label">关键洞察</span>
+      散货码头EPC总承包业务，就是将这一整条链打包成一个解决方案交付。ZPMC覆盖除皮带机以外的全部关键设备，具备从设计到竣工的一站式能力。
+    </div>
+  </div>
+
+  <!-- Chain 3: Offshore -->
+  <div class="chain-block fi">
+    <div class="chain-label">
+      <span class="chain-num">03</span>
+      <div>
+        <div class="chain-title">海工产业链</div>
+        <div class="chain-sub">建设期 + 运营期配套</div>
+      </div>
+    </div>
+    <div class="chain-flow-split">
+      <div class="chain-branch">
+        <div class="branch-title">海上风电</div>
+        <div class="chain-flow chain-flow-v">
+          <div class="chain-node node-blue">
+            <div class="node-icon">🔩</div>
+            <div class="node-name">打桩船</div>
+            <div class="node-tag">桩基础施工</div>
+          </div>
+          <div class="chain-arrow chain-arrow-v">↓</div>
+          <div class="chain-node node-red">
+            <div class="node-icon">🌬</div>
+            <div class="node-name">自升式风电<br>安装平台</div>
+            <div class="node-tag">安装风机</div>
+          </div>
+          <div class="chain-arrow chain-arrow-v">↓</div>
+          <div class="chain-node node-gold">
+            <div class="node-icon">🛳</div>
+            <div class="node-name">风电运维船<br>SOV</div>
+            <div class="node-tag">建成后日常运维</div>
+          </div>
+        </div>
+      </div>
+      <div class="chain-branch">
+        <div class="branch-title">海上油气 / 结构物</div>
+        <div class="chain-flow chain-flow-v">
+          <div class="chain-node node-blue">
+            <div class="node-icon">🏭</div>
+            <div class="node-name">海工模块制造<br>（升压站/换流站）</div>
+            <div class="node-tag">ZPMC自建</div>
+          </div>
+          <div class="chain-arrow chain-arrow-v">↓</div>
+          <div class="chain-node node-red">
+            <div class="node-icon">🏗</div>
+            <div class="node-name">起重船<br>Heavy Lift Vessel</div>
+            <div class="node-tag">吊装模块到位</div>
+          </div>
+          <div class="chain-arrow chain-arrow-v">↓</div>
+          <div class="chain-node node-gold">
+            <div class="node-icon">🔧</div>
+            <div class="node-name">起重铺管船<br>Pipe-Laying Vessel</div>
+            <div class="node-tag">同步铺设海底管道</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="chain-insight">
+      <span class="insight-label">关键洞察</span>
+      振华重工既制造海工模块（升压站、换流站），又制造把模块吊装到位的<strong>起重船</strong>——"货物"和"搬运工"都是自己造的，垂直整合度极高，形成极强的竞争壁垒。
+    </div>
+  </div>
+
+  <!-- Chain 4: Hinterland -->
+  <div class="chain-block fi">
+    <div class="chain-label">
+      <span class="chain-num">04</span>
+      <div>
+        <div class="chain-title">港口至腹地链</div>
+        <div class="chain-sub">江海联运 · 铁海联运延伸</div>
+      </div>
+    </div>
+    <div class="chain-flow">
+      <div class="chain-node node-red">
+        <div class="node-icon">⚓</div>
+        <div class="node-name">海港<br>岸桥 + 场桥</div>
+        <div class="node-tag">集装箱码头</div>
+      </div>
+      <div class="chain-arrow">→</div>
+      <div class="chain-node node-gold">
+        <div class="node-icon">🚛</div>
+        <div class="node-name">集卡 / 驳船</div>
+        <div class="node-tag">短途转运</div>
+      </div>
+      <div class="chain-arrow">→</div>
+      <div class="chain-node node-blue">
+        <div class="node-icon">⛵</div>
+        <div class="node-name">内河码头<br>内河岸桥 + 轨道吊</div>
+        <div class="node-tag">江海联运节点</div>
+      </div>
+      <div class="chain-arrow">→</div>
+      <div class="chain-node node-navy">
+        <div class="node-icon">🚆</div>
+        <div class="node-name">铁路货运站<br>铁路RTG + RMGC</div>
+        <div class="node-tag">铁海联运节点</div>
+      </div>
+      <div class="chain-arrow">→</div>
+      <div class="chain-node node-muted">
+        <div class="node-icon">📦</div>
+        <div class="node-name">内陆目的地</div>
+      </div>
+    </div>
+    <div class="chain-insight">
+      <span class="insight-label">关键洞察</span>
+      南沙四期就是"海轮泊位 + 驳船泊位"联动的典型案例。随着国内"江海联运""铁海联运"政策持续推进，ZPMC在内河和铁路腹地设备上的布局战略价值日益凸显。
+    </div>
+  </div>
+
+  <!-- Layer 5: Automation as integration layer -->
+  <div class="chain-block fi chain-block-highlight">
+    <div class="chain-label">
+      <span class="chain-num" style="background:var(--navy);color:white;">∞</span>
+      <div>
+        <div class="chain-title" style="color:var(--navy);">自动化码头 = 跨板块集成层</div>
+        <div class="chain-sub">将多条链整合为一个交付整体</div>
+      </div>
+    </div>
+    <div class="integration-grid">
+      <div class="int-item">
+        <div class="int-label">硬件层</div>
+        <div class="int-tags">
+          <span class="int-tag">岸桥 STS</span>
+          <span class="int-tag">ARMG / ASC</span>
+          <span class="int-tag">AGV / IGV</span>
+          <span class="int-tag">正面吊</span>
+          <span class="int-tag">空箱堆高机</span>
+        </div>
+      </div>
+      <div class="int-arrow-h">＋</div>
+      <div class="int-item">
+        <div class="int-label">软件/系统层（自研）</div>
+        <div class="int-tags">
+          <span class="int-tag int-tag-navy">ECS 设备控制</span>
+          <span class="int-tag int-tag-navy">EZ 电控系统</span>
+          <span class="int-tag int-tag-navy">VMS 车辆管理</span>
+          <span class="int-tag int-tag-navy">SDS/TDS/SPSS 感知</span>
+          <span class="int-tag int-tag-navy">S.E.C.T.I. 项目管理</span>
+        </div>
+      </div>
+      <div class="int-arrow-h">=</div>
+      <div class="int-item int-result">
+        <div class="int-label">一体化交付</div>
+        <div class="int-desc">单项目合同金额大幅提升，竞争壁垒远高于单卖设备，是ZPMC近年来最具战略价值的业务模式</div>
+      </div>
+    </div>
+  </div>
+
 </section>
 
 <!-- SOURCES -->
