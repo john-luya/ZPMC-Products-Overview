@@ -1,0 +1,1132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>振华重工 ZPMC — 业务与产品全览</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;600;700&family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #f7f5f0;
+  --bg2: #ffffff;
+  --bg3: #efecea;
+  --red: #c8272d;
+  --red-light: #f9eaea;
+  --navy: #1a2e4a;
+  --navy-mid: #2d4a6e;
+  --blue-soft: #e8eef7;
+  --gold: #b8860b;
+  --gold-light: #fdf6e3;
+  --text: #1a1a1a;
+  --text-mid: #444;
+  --text-muted: #888;
+  --border: #ddd9d0;
+  --border-soft: #ece8e0;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Barlow', sans-serif;
+  font-weight: 400;
+  line-height: 1.7;
+  font-size: 18px;
+}
+
+/* ── HERO ── */
+.hero {
+  background: var(--navy);
+  color: white;
+  padding: 80px 8vw 70px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::after {
+  content: 'ZPMC';
+  position: absolute;
+  right: -2vw;
+  bottom: -30px;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 700;
+  font-size: clamp(120px, 18vw, 220px);
+  color: rgba(255,255,255,0.04);
+  line-height: 1;
+  letter-spacing: -0.05em;
+  user-select: none;
+  pointer-events: none;
+}
+
+.hero-label {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.5);
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-family: 'Noto Serif SC', serif;
+  font-weight: 700;
+  font-size: clamp(32px, 5vw, 58px);
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+
+.hero h1 em {
+  font-style: normal;
+  color: #f0a0a3;
+}
+
+.hero-sub {
+  font-size: 18px;
+  color: rgba(255,255,255,0.6);
+  max-width: 500px;
+  margin-bottom: 48px;
+  line-height: 1.8;
+}
+
+.hero-stats {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.stat {
+  border-top: 2px solid var(--red);
+  padding-top: 10px;
+  min-width: 90px;
+}
+
+.stat-n {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 700;
+  font-size: 28px;
+  color: white;
+  line-height: 1;
+}
+
+.stat-l {
+  font-size: 13px;
+  color: rgba(255,255,255,0.5);
+  letter-spacing: 0.08em;
+  margin-top: 4px;
+}
+
+/* ── NAV ── */
+nav {
+  background: white;
+  border-bottom: 1px solid var(--border);
+  padding: 0 8vw;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  gap: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.06);
+}
+nav::-webkit-scrollbar { display: none; }
+
+nav a {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  text-decoration: none;
+  padding: 14px 16px;
+  white-space: nowrap;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s, border-color 0.2s;
+}
+nav a:hover { color: var(--red); border-color: var(--red); }
+
+/* ── SECTIONS ── */
+section {
+  padding: 64px 8vw 56px;
+  border-bottom: 1px solid var(--border-soft);
+}
+
+section:nth-child(odd) { background: var(--bg2); }
+section:nth-child(even) { background: var(--bg); }
+
+.sec-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  margin-bottom: 40px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid var(--border);
+}
+
+.sec-num {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  color: var(--red);
+  background: var(--red-light);
+  padding: 4px 10px;
+  border-radius: 2px;
+  margin-top: 6px;
+  flex-shrink: 0;
+}
+
+.sec-meta { flex: 1; }
+
+.sec-tag {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.sec-title {
+  font-family: 'Noto Serif SC', serif;
+  font-weight: 700;
+  font-size: clamp(22px, 3vw, 30px);
+  color: var(--navy);
+  line-height: 1.2;
+  margin-bottom: 10px;
+}
+
+.sec-desc {
+  color: var(--text-muted);
+  font-size: 16px;
+  max-width: 600px;
+  line-height: 1.85;
+}
+
+/* ── OVERVIEW GRID ── */
+.ov-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  margin-bottom: 32px;
+}
+
+.ov-item {
+  background: white;
+  padding: 24px 26px;
+}
+
+.ov-item h4 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--red);
+  margin-bottom: 10px;
+}
+
+.ov-item p {
+  font-size: 15px;
+  color: var(--text-mid);
+  line-height: 1.85;
+}
+
+/* ── CALLOUT ── */
+.callout {
+  background: var(--blue-soft);
+  border-left: 3px solid var(--navy-mid);
+  padding: 16px 20px;
+  font-size: 15px;
+  color: var(--navy);
+  line-height: 1.85;
+  border-radius: 0 4px 4px 0;
+  margin: 20px 0;
+}
+.callout strong { font-weight: 600; color: var(--navy); }
+
+.callout-gold {
+  background: var(--gold-light);
+  border-left-color: var(--gold);
+  color: #5a4000;
+}
+
+/* ── PRODUCT CARDS ── */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 22px 24px 24px;
+  transition: box-shadow 0.2s, transform 0.2s;
+  position: relative;
+}
+
+.card:hover {
+  box-shadow: 0 4px 20px rgba(26,46,74,0.1);
+  transform: translateY(-2px);
+}
+
+.card-badge {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  background: var(--red-light);
+  color: var(--red);
+  padding: 2px 7px;
+  border-radius: 2px;
+}
+
+.card-en {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: 0.05em;
+  color: var(--navy);
+  text-transform: uppercase;
+  margin-bottom: 2px;
+}
+
+.card-zh {
+  font-family: 'Noto Serif SC', serif;
+  font-size: 14.5px;
+  color: var(--gold);
+  margin-bottom: 12px;
+  font-weight: 400;
+}
+
+.card-desc {
+  font-size: 14.5px;
+  color: var(--text-mid);
+  line-height: 1.8;
+  margin-bottom: 12px;
+}
+
+.card-ref {
+  font-size: 13px;
+  color: var(--text-muted);
+  padding-top: 10px;
+  border-top: 1px solid var(--border-soft);
+}
+.card-ref::before { content: '项目 ▸ '; color: var(--red); font-weight: 500; }
+
+/* ── TABLES ── */
+.tbl-wrap { overflow-x: auto; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+thead tr {
+  background: var(--navy);
+  color: white;
+}
+
+thead th {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  padding: 12px 16px;
+  text-align: left;
+}
+
+tbody tr {
+  border-bottom: 1px solid var(--border-soft);
+  transition: background 0.15s;
+}
+tbody tr:hover { background: var(--bg3); }
+tbody tr:last-child { border-bottom: none; }
+
+td {
+  padding: 14px 16px;
+  vertical-align: top;
+  line-height: 1.75;
+  color: var(--text-mid);
+}
+
+td:first-child {
+  font-weight: 500;
+  color: var(--navy);
+  min-width: 140px;
+}
+
+td .zh {
+  font-family: 'Noto Serif SC', serif;
+  display: block;
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-top: 2px;
+  font-weight: 300;
+}
+
+td .tag {
+  display: inline-block;
+  background: var(--red-light);
+  color: var(--red);
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  font-weight: 600;
+  text-transform: uppercase;
+  padding: 1px 6px;
+  border-radius: 2px;
+  margin-left: 6px;
+  vertical-align: middle;
+}
+
+/* ── SUB SECTIONS ── */
+.sub-title {
+  font-family: 'Noto Serif SC', serif;
+  font-weight: 600;
+  font-size: 18px;
+  color: var(--navy);
+  padding: 10px 14px;
+  background: var(--blue-soft);
+  border-left: 3px solid var(--navy-mid);
+  margin: 36px 0 18px;
+}
+
+/* ── PROJECT CARDS ── */
+.proj-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.proj-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.proj-card-head {
+  background: var(--navy);
+  color: white;
+  padding: 14px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.proj-card-head h3 {
+  font-family: 'Noto Serif SC', serif;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.proj-card-head .badge {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  background: var(--red);
+  padding: 3px 8px;
+  border-radius: 2px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.proj-card-body { padding: 16px 18px; }
+
+.proj-card-body ul { list-style: none; }
+
+.proj-card-body li {
+  font-size: 14.5px;
+  color: var(--text-mid);
+  padding: 5px 0 5px 14px;
+  position: relative;
+  border-bottom: 1px solid var(--border-soft);
+  line-height: 1.7;
+}
+.proj-card-body li:last-child { border-bottom: none; }
+.proj-card-body li::before {
+  content: '—';
+  position: absolute;
+  left: 0;
+  color: var(--red);
+  font-size: 11px;
+  top: 7px;
+}
+
+/* ── SYS GRID ── */
+.sys-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  margin-bottom: 32px;
+}
+
+.sys-item {
+  background: white;
+  padding: 20px 22px;
+}
+
+.sys-item h4 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--navy-mid);
+  margin-bottom: 8px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--border-soft);
+}
+
+.sys-item p {
+  font-size: 14.5px;
+  color: var(--text-mid);
+  line-height: 1.8;
+}
+
+/* ── MINI CARDS ── */
+.mini-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 8px;
+}
+
+.mini-card {
+  background: white;
+  border: 1px solid var(--border);
+  padding: 12px 14px;
+  border-radius: 3px;
+}
+
+.mini-card .en {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--navy);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.mini-card .zh2 {
+  font-size: 13.5px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+/* ── SOURCES ── */
+.sources {
+  background: var(--navy);
+  color: white;
+  padding: 56px 8vw;
+}
+
+.sources h2 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.4);
+  margin-bottom: 28px;
+}
+
+.src-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.src-item { display: flex; gap: 12px; font-size: 13px; }
+
+.src-n {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 1;
+  color: rgba(200,39,45,0.5);
+  flex-shrink: 0;
+  width: 24px;
+}
+
+.src-name { color: rgba(255,255,255,0.85); margin-bottom: 3px; font-size: 15px; }
+.src-meta { color: rgba(255,255,255,0.35); font-size: 13px; line-height: 1.6; }
+
+/* ── FOOTER ── */
+footer {
+  background: #111b2b;
+  color: rgba(255,255,255,0.4);
+  padding: 24px 8vw;
+  font-size: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+footer .warn {
+  color: rgba(201,168,76,0.7);
+  max-width: 520px;
+  line-height: 1.7;
+  font-size: 13px;
+}
+
+/* ── FADE IN ── */
+.fi { opacity: 0; transform: translateY(14px); transition: opacity 0.5s ease, transform 0.5s ease; }
+.fi.v { opacity: 1; transform: translateY(0); }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 700px) {
+  section { padding: 48px 5vw 40px; }
+  nav { padding: 0 5vw; }
+  .hero { padding: 60px 5vw 56px; }
+  .hero-stats { gap: 24px; }
+}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <p class="hero-label">振华重工集团 · 产品知识手册</p>
+  <h1>ZPMC<br><em>业务与产品</em>全览</h1>
+  <p class="hero-sub">Shanghai Zhenhua Heavy Industries Co., Ltd.<br>全球重型装备制造领导者 · 产品覆盖105个国家和地区</p>
+  <div class="hero-stats">
+    <div class="stat"><div class="stat-n">1992</div><div class="stat-l">成立年份</div></div>
+    <div class="stat"><div class="stat-n">105+</div><div class="stat-l">国家和地区</div></div>
+    <div class="stat"><div class="stat-n">8</div><div class="stat-l">国内生产基地</div></div>
+    <div class="stat"><div class="stat-n">20+</div><div class="stat-l">自有运输船（艘）</div></div>
+    <div class="stat"><div class="stat-n">7</div><div class="stat-l">核心业务板块</div></div>
+  </div>
+</div>
+
+<nav>
+  <a href="#overview">公司简介</a>
+  <a href="#quayside">岸桥</a>
+  <a href="#yard">场桥</a>
+  <a href="#bulk">散货</a>
+  <a href="#mobile">流动机械</a>
+  <a href="#hinterland">内河/铁路</a>
+  <a href="#offshore">海工</a>
+  <a href="#auto">自动化码头</a>
+  <a href="#sources">参考来源</a>
+</nav>
+
+<!-- 00 公司简介 -->
+<section id="overview">
+  <div class="sec-header fi">
+    <span class="sec-num">00</span>
+    <div class="sec-meta">
+      <p class="sec-tag">Company Overview</p>
+      <h2 class="sec-title">公司简介</h2>
+      <p class="sec-desc">上海振华重工（集团）股份有限公司，国有控股A+B股上市，母公司为中国交通建设集团（世界500强），是世界最大的重型装备制造商之一。</p>
+    </div>
+  </div>
+  <div class="ov-grid fi">
+    <div class="ov-item">
+      <h4>战略定位</h4>
+      <p>聚焦主业、专注专业，以钢为纲，相关有限多元化。巩固港机、海工、船运等传统优势业务；加速发展大重特钢结构、风电、智慧停车等成长业务；拓展服务创新及后市场服务；适度发展投融资业务。</p>
+    </div>
+    <div class="ov-item">
+      <h4>基本情况</h4>
+      <p>总部位于上海，在沪苏两地拥有8个生产基地，全球设有多家海外分支机构。自有约20艘6万至10万DWT整机运输船，可将大型产品运往全球，产品已进入全球105个国家和地区。</p>
+    </div>
+    <div class="ov-item">
+      <h4>核心竞争力</h4>
+      <p>在港口起重机、海工装备、散货设备等多个细分领域拥有全球领先的市场占有率。自主研发的ECS设备控制系统已成功进入国际自动化码头市场，多项产品技术全球首创。</p>
+    </div>
+    <div class="ov-item">
+      <h4>联系信息</h4>
+      <p>总部地址：中国上海市东方路3261号，邮编200125<br>电话：+86 21 58396666<br>网站：www.zpmc.com</p>
+    </div>
+  </div>
+  <div class="callout fi">
+    <strong>业务发展路径：</strong> 传统优势（港机·海工·船运）→ 成长业务（大重特钢结构·风电·智慧停车）→ 服务创新（后市场·数字化·智慧港口）→ 投融资及新业务探索
+  </div>
+</section>
+
+<!-- 01 岸桥 -->
+<section id="quayside">
+  <div class="sec-header fi">
+    <span class="sec-num">01</span>
+    <div class="sec-meta">
+      <p class="sec-tag">Quayside Crane · STS</p>
+      <h2 class="sec-title">岸桥</h2>
+      <p class="sec-desc">集装箱码头岸边起重机，是振华重工的核心传统产品。从小型内河港口到超大型深水码头，覆盖全规格产品线。</p>
+    </div>
+  </div>
+  <div class="tbl-wrap fi">
+    <table>
+      <thead><tr><th>产品</th><th>主要特点</th><th>代表项目</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>标准岸桥<span class="zh">Standard STS</span></td>
+          <td>覆盖各主流规格，适配不同吨位集装箱船舶作业需求。</td>
+          <td>—</td>
+        </tr>
+        <tr>
+          <td>低姿态岸桥<span class="zh">Low Profile STS</span></td>
+          <td>超矮桁架大梁；"O"型新式悬挂系统；新型闭环起升缠绕系统；适应严格的航空限高要求。</td>
+          <td>美国佛罗里达 PED Terminal（12.8m超低姿态）</td>
+        </tr>
+        <tr>
+          <td>鹅颈式岸桥<span class="zh">Gooseneck STS</span></td>
+          <td>世界规格最大的超大折臂大梁岸桥，前伸距66.5m，折臂长度53m；内外两段独立仰起；平行四边形折臂系统确保大梁全程水平，满足航空限高要求。</td>
+          <td>西班牙 TERCAT Terminal <span class="tag">世界最大</span></td>
+        </tr>
+        <tr>
+          <td>双起升双小车岸桥<span class="zh">Dual Hoist & Double Trolley</span></td>
+          <td>结合双起升和双小车各自优势，极大提升装卸效率；实现码头自动化，降低人工成本。</td>
+          <td>美国 LBCT <span class="tag">自动化</span></td>
+        </tr>
+        <tr>
+          <td>3E Plus 超大型岸桥<span class="zh">3E Plus STS</span></td>
+          <td>当今世界参数最大岸桥：前伸距80m，后伸距30m，额定起重（钢丝绳下）160t；三排拉杆系统；三托架小车缠绕系统；机房顶太阳能光伏发电。</td>
+          <td>迪拜 DP World Terminal <span class="tag">世界最大参数</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- 02 场桥 -->
+<section id="yard">
+  <div class="sec-header fi">
+    <span class="sec-num">02</span>
+    <div class="sec-meta">
+      <p class="sec-tag">Yard Crane · RTG / ASC / ARMG / RMGC</p>
+      <h2 class="sec-title">场桥</h2>
+      <p class="sec-desc">堆场起重设备，涵盖轮胎式与轨道式、传统与自动化全系列，是振华重工营收的重要支柱。</p>
+    </div>
+  </div>
+  <div class="cards fi">
+    <div class="card">
+      <div class="card-en">RTG</div>
+      <div class="card-zh">轮胎吊 · 轮胎式龙门起重机</div>
+      <p class="card-desc">新八绳MAX小车设计；国内首个采用16轮大车方案；控制逻辑简单，易升级自动化；自重轻，降低整机能耗，提高轮胎寿命。</p>
+      <p class="card-ref">海口港、宁波北一集司</p>
+    </div>
+    <div class="card">
+      <div class="card-badge">自动化</div>
+      <div class="card-en">ARTG</div>
+      <div class="card-zh">自动化轮胎吊</div>
+      <p class="card-desc">首个自动化轮胎吊项目；八绳缠绕系统；多融合定位技术；可实现全自动化作业。</p>
+      <p class="card-ref">泰国 HPH 蓝莱帮（全球首个ARTG项目）</p>
+    </div>
+    <div class="card">
+      <div class="card-en">E-RTG</div>
+      <div class="card-zh">电缆卷筒式轮胎吊</div>
+      <p class="card-desc">中高压上机，提高电力输送效率；首个采用新八绳小车的轮胎吊；节能环保，适合绿色港口建设。</p>
+      <p class="card-ref">意大利 PSA VTE</p>
+    </div>
+    <div class="card">
+      <div class="card-badge">自动化</div>
+      <div class="card-en">ASC</div>
+      <div class="card-zh">自动化轨道吊（无悬臂）</div>
+      <p class="card-desc">高速大车；自动大车锚定与防风系固二合一；适配全自动化码头堆场布置。</p>
+      <p class="card-ref">青岛港二期</p>
+    </div>
+    <div class="card">
+      <div class="card-badge">自动化</div>
+      <div class="card-en">ARMG</div>
+      <div class="card-zh">自动化悬臂轨道吊（单/双悬臂）</div>
+      <p class="card-desc">无/单/双悬臂多机型；双箱自动化、超高对箱精度；外集卡自动着箱；智能一键防风；ZPMC自主知识产权ECS智能设备管理系统。</p>
+      <p class="card-ref">上海洋山四期、新加坡 PSA、英国利物浦 Peel Ports</p>
+    </div>
+    <div class="card">
+      <div class="card-badge">全球首创</div>
+      <div class="card-en">RMGC</div>
+      <div class="card-zh">铁路轨道吊</div>
+      <p class="card-desc">全功能回转小车（±90°旋转）；全球首个自动化铁路吊；大跨度箱梁桁架混合龙门架；双倍率八绳缠绕；转弯大车技术。</p>
+      <p class="card-ref">澳大利亚悉尼 Port Botany (Patrick Terminal)</p>
+    </div>
+  </div>
+</section>
+
+<!-- 03 散货 -->
+<section id="bulk">
+  <div class="sec-header fi">
+    <span class="sec-num">03</span>
+    <div class="sec-meta">
+      <p class="sec-tag">Bulk-Cargo Machinery · EPC</p>
+      <h2 class="sec-title">散货设备与总承包</h2>
+      <p class="sec-desc">覆盖散货码头全流程装卸设备，并提供散货码头EPC总承包整体解决方案。</p>
+    </div>
+  </div>
+  <div class="tbl-wrap fi">
+    <table>
+      <thead><tr><th>产品</th><th>主要特点</th><th>代表项目</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>桥式抓斗卸船机<span class="zh">Grab Type Ship Unloader</span></td>
+          <td>额定产率最高3000t/h，最大产率达4000t/h；额定起重84t，单次抓取56t；前伸距53m，可卸40万DWT散货船。四卷筒机械差动设计；移动式三分叉曲面溜筒，通过EDEM料流仿真优化，防堵、防漏、防磨损。</td>
+          <td>青岛港3500t/h <span class="tag">世界最大</span>；宁波舟山3000t/h；巴西Vale维多利亚港2000t/h</td>
+        </tr>
+        <tr>
+          <td>多用途卸船机<span class="zh">Multi-Purpose Ship Unloader</span></td>
+          <td>同时具备抓斗散货卸载与集装箱吊运两种功能；起升、小车运行机构及缠绕系统两种机型融为一体，可快速切换。</td>
+          <td>澳大利亚 EPA 1000t/h</td>
+        </tr>
+        <tr>
+          <td>堆料机<span class="zh">Stacker</span></td>
+          <td>用于散货堆场的堆料作业。</td>
+          <td>—</td>
+        </tr>
+        <tr>
+          <td>取料机<span class="zh">Reclaimer</span></td>
+          <td>用于散货堆场的取料作业。</td>
+          <td>—</td>
+        </tr>
+        <tr>
+          <td>堆取料机<span class="zh">Stacker/Reclaimer</span></td>
+          <td>兼具堆料与取料的一体化设备。</td>
+          <td>—</td>
+        </tr>
+        <tr>
+          <td>装船机<span class="zh">Ship Loader</span></td>
+          <td>用于将散货物料装载至船舶。</td>
+          <td>—</td>
+        </tr>
+        <tr>
+          <td>散货码头总承包（EPC）<span class="zh">Bulk Terminal EPC</span> <span class="tag">整体方案</span></td>
+          <td>从规划设计到全套设备供货与安装调试的整体解决方案，包含码头工艺设计、设备选型、施工管理及竣工交付。</td>
+          <td>—</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- 04 流动机械 -->
+<section id="mobile">
+  <div class="sec-header fi">
+    <span class="sec-num">04</span>
+    <div class="sec-meta">
+      <p class="sec-tag">Port Mobile Handling Machinery</p>
+      <h2 class="sec-title">港口流动机械</h2>
+      <p class="sec-desc">跨运车、正面吊与空箱堆高机系列，服务于集装箱堆场水平搬运、堆叠与倒箱作业。</p>
+    </div>
+  </div>
+  <div class="cards fi">
+    <div class="card">
+      <div class="card-en">Straddle Carrier</div>
+      <div class="card-zh">跨运车（普通型）</div>
+      <p class="card-desc">一过一 / 一过三规格；额定载重40–50t；欧五排放标准；全水冷驱动系统可选；多个全球首进市场里程碑。</p>
+      <p class="card-ref">西班牙巴塞罗那 HPH BEST（首进欧洲）；南非德班 TPT（首进非洲）</p>
+    </div>
+    <div class="card">
+      <div class="card-badge">全球首个</div>
+      <div class="card-en">Automated SC</div>
+      <div class="card-zh">自动化跨运车</div>
+      <p class="card-desc">全球首个自动化跨运车项目；多融合定位系统；无人自主导航；50t载重，24km/h运行速度。</p>
+      <p class="card-ref">瑞典斯德哥尔摩 HPH CTN</p>
+    </div>
+    <div class="card">
+      <div class="card-badge">世界首台</div>
+      <div class="card-en">LNG Straddle Carrier</div>
+      <div class="card-zh">LNG 混动跨运车</div>
+      <p class="card-desc">世界首台LNG混合动力跨运车；40t载重，30km/h；作为釜山港务局教练设备，绿色转型标志性产品。</p>
+      <p class="card-ref">韩国釜山 BPA</p>
+    </div>
+    <div class="card">
+      <div class="card-en">Reach Stacker (Heavy)</div>
+      <div class="card-zh">超级重箱正面吊 ZHRS4545S-5</div>
+      <p class="card-desc">可跨铁路两条轨道起吊重箱；变轴距轻量化设计；第一、二排45t，第三排31t；通过性更好，更节能。</p>
+      <p class="card-ref">俄罗斯 Nutep</p>
+    </div>
+    <div class="card">
+      <div class="card-en">Reach Stacker (Standard)</div>
+      <div class="card-zh">标准正面吊 ZHRS4531S-5</div>
+      <p class="card-desc">轻量化设计，结构减重10t载荷不变；液压能量回收系统最高节能35%，综合节能16%；第三代液电控制系统。</p>
+      <p class="card-ref">上海港 SIPG</p>
+    </div>
+    <div class="card">
+      <div class="card-en">Empty Container Handler</div>
+      <div class="card-zh">空箱堆高机 / 双箱堆高机</div>
+      <p class="card-desc">普通型（6层，10t）；双箱型 ZHD100C8S（8层，单次抓取两个空箱，八字姿态作业）；可用于自动化码头AGV整机救援。</p>
+      <p class="card-ref">新加坡 PSA（双箱型）；俄罗斯 Nutep（6层普通型）</p>
+    </div>
+  </div>
+</section>
+
+<!-- 05 内河/铁路 -->
+<section id="hinterland">
+  <div class="sec-header fi">
+    <span class="sec-num">05</span>
+    <div class="sec-meta">
+      <p class="sec-tag">Hinterland Machinery · Inland / Rail</p>
+      <h2 class="sec-title">内河 · 铁路腹地设备</h2>
+      <p class="sec-desc">专为内河码头和铁路货运场站设计的轻型化及专用起重设备，助力多式联运体系建设。</p>
+    </div>
+  </div>
+  <div class="tbl-wrap fi">
+    <table>
+      <thead><tr><th>产品</th><th>主要特点</th><th>代表项目</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>全管结构门框轻型岸桥<span class="zh">Full Spiral Pipe Frame Light Crane</span></td>
+          <td>全管结构整机减重20%；风载荷减少50%；轮压降低15%；新八绳MAX防摆，稳定性提高15%，制作效率提升至少50%。</td>
+          <td>广州港（QC-30）</td>
+        </tr>
+        <tr>
+          <td>内河轻型岸桥<span class="zh">Inland Light Crane</span></td>
+          <td>半圆形大梁结构，显著降低整机迎风载荷及能耗；电控算法简单，易于后续自动化改造；适配内河码头工况与市场，轻量经济。</td>
+          <td>海口港（40t-16m）；黄石港（35t-40m）</td>
+        </tr>
+        <tr>
+          <td>内河轨道吊（RMG）<span class="zh">Inland Rail-Mounted Gantry</span></td>
+          <td>首创半圆形大梁用于轨道吊；控制算法简单，为后续自动化港口建设提供保障。</td>
+          <td>海口港轨道吊</td>
+        </tr>
+        <tr>
+          <td>铁路自动化轨道吊<span class="zh">Automated Rail RTG</span> <span class="tag">国内首台</span></td>
+          <td>攻克多项技术难关，国内首个用于铁路的自动化轨道吊，为铁路自动化树立风向标。</td>
+          <td>钦州自动化轨道吊</td>
+        </tr>
+        <tr>
+          <td>铁路场站轨道吊<span class="zh">Railway Cargo Terminal RMG</span></td>
+          <td>适用于铁路场站，满足火车集装箱装卸作业，在国内多个铁路站点广泛使用。</td>
+          <td>重庆铁路中心站</td>
+        </tr>
+        <tr>
+          <td>铁路 RMGC（自动化）<span class="zh">Automated Rail RMGC</span> <span class="tag">全球首台</span></td>
+          <td>全球首台自动化铁路轨道吊；双倍率八绳缠绕；回转小车（±90°）；转弯大车；大跨距箱梁桁架混合式龙门架。</td>
+          <td>美国洛杉矶 LBCT</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- 06 海工 -->
+<section id="offshore">
+  <div class="sec-header fi">
+    <span class="sec-num">06</span>
+    <div class="sec-meta">
+      <p class="sec-tag">Offshore Business · 7 Sub-Categories</p>
+      <h2 class="sec-title">海工业务</h2>
+      <p class="sec-desc">振华重工产品线最广、技术壁垒最高的板块，从海上风电到深海油气全面覆盖，共7大子类产品。</p>
+    </div>
+  </div>
+
+  <p class="sub-title fi">① 海上风电安装平台 · Offshore Wind Farm Installation Platform</p>
+  <div class="tbl-wrap fi">
+    <table>
+      <thead><tr><th>产品</th><th>特点</th><th>代表项目</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>自升式风电安装平台<span class="zh">Jack-up Installation Platform</span></td>
+          <td>自2009年起自主研发，从首艘800t起步，已形成系列化产品；在国内领域起重能力和类型处于领先地位；为国家绿色清洁能源开发提供强有力装备支撑。</td>
+          <td>龙源振华叁号（2000t）；三航风和（1200t，CCCC三航局）</td>
+        </tr>
+        <tr>
+          <td>风电运维船<span class="zh">Service Operation Vessel (SOV)</span></td>
+          <td>专为海上风电场运营维护作业设计，承担风机例行维护、故障抢修等任务。</td>
+          <td>上海电气风电运维船</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p class="sub-title fi">② 起重船 · Heavy Lift Vessel</p>
+  <div class="callout fi">
+    振华重工累计交付起重船超 <strong>20艘</strong>，起重能力覆盖 <strong>600t ~ 12,000t</strong>，包含固定臂架式和全回转式，可自航或非自航，可配备动力定位或锚泊定位。代表产品"振华30"以12,000t全回转起重能力享有"大国重器"美誉。
+  </div>
+  <div class="tbl-wrap fi">
+    <table>
+      <thead><tr><th>代表产品</th><th>吨位 / 类型</th><th>客户</th></tr></thead>
+      <tbody>
+        <tr><td>振华30</td><td>12,000t 全回转 <span class="tag">中国最大</span></td><td>振华自有</td></tr>
+        <tr><td>蓝鲸</td><td>7,500t 全回转</td><td>中海油 CNOOC</td></tr>
+        <tr><td>华天龙</td><td>4,000t 全回转</td><td>广州打捞局</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p class="sub-title fi">③ 起重铺管船 · Derrick Pipe-Laying Vessel</p>
+  <div class="tbl-wrap fi">
+    <table>
+      <thead><tr><th>代表产品</th><th>规格与特点</th><th>客户</th></tr></thead>
+      <tbody>
+        <tr><td>德合</td><td>5,000t；J-Lay（Royal IHC）+ S-Lay（REMACUT）双系统；船长215m；DP3+8锚点定位；主吊机5000mt@40m</td><td>烟台打捞局</td></tr>
+        <tr><td>创力</td><td>4,500t 起重铺管船</td><td>上海打捞局</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p class="sub-title fi">④ 特种海洋工程船 · Special Marine Vessels</p>
+  <div class="tbl-wrap fi">
+    <table>
+      <thead><tr><th>产品</th><th>代表项目</th></tr></thead>
+      <tbody>
+        <tr><td>深水多功能饱和潜水支持船<span class="zh">Deepwater Multipurpose DSV</span></td><td>Pelagic（DNV +1A1 认证）</td></tr>
+        <tr><td>抛石整平船<span class="zh">Stone Dumper Vessel</span></td><td>港珠澳大桥项目</td></tr>
+        <tr><td>打桩船<span class="zh">Pile Driving Vessel</span></td><td>一航局 140m 级</td></tr>
+        <tr><td>自航式铺缆船<span class="zh">Self-Propelled Cable-Laying Vessel</span></td><td>Nudurance（荷兰 Boskalis）</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p class="sub-title fi">⑤ 海工模块 · Offshore Module</p>
+  <div class="callout fi">
+    承建各类大型海上钢结构模块，已交付项目包括 <strong>海上升压站</strong>（Offshore Substation）与 <strong>换流站</strong>（Converter Station）等。代表项目：三峡如东海上换流站、三峡阳江升压站、龙源大丰升压站、中广核如东升压站、粤电外罗升压站。
+  </div>
+
+  <p class="sub-title fi">⑥ 海工核心配套件 · Core Components</p>
+  <div class="mini-cards fi">
+    <div class="mini-card"><div class="en">Heavy-duty Winch</div><div class="zh2">大型锚绞机</div></div>
+    <div class="mini-card"><div class="en">Jacking-up System</div><div class="zh2">升降系统</div></div>
+    <div class="mini-card"><div class="en">Single Mooring</div><div class="zh2">单点系泊</div></div>
+    <div class="mini-card"><div class="en">Dynamic Positioning System</div><div class="zh2">动力定位系统和装置</div></div>
+    <div class="mini-card"><div class="en">Active Heave Compensation Gangway</div><div class="zh2">波浪补偿可伸缩式栈桥</div></div>
+    <div class="mini-card"><div class="en">ROV & Full Support Equipment</div><div class="zh2">ROV 及全套支持保障设备</div></div>
+  </div>
+
+  <p class="sub-title fi">⑦ 自升式钻井平台 · Jack-up Drilling Rig</p>
+  <div class="callout callout-gold fi">
+    按 <strong>Freide & Goldman JU2000E</strong> 设计，最大钻深 35,000ft，适用水深 400ft，桩腿总长 167m，定员 140 人，钻井作业范围 75ft×30ft，配备直升机甲板（S61N&S92）。
+  </div>
+</section>
+
+<!-- 07 自动化码头 -->
+<section id="auto">
+  <div class="sec-header fi">
+    <span class="sec-num">07</span>
+    <div class="sec-meta">
+      <p class="sec-tag">Automated Terminal · End-to-End Solution</p>
+      <h2 class="sec-title">自动化码头整体解决方案</h2>
+      <p class="sec-desc">横跨岸桥、场桥、流动机械与软件系统的集成业务，提供「硬件设备 + 自主软件 + 系统集成」一体化交付，是振华重工近年来最具战略价值的业务板块。</p>
+    </div>
+  </div>
+
+  <p class="sub-title fi" style="margin-top:0">▸ 系统架构 — 软硬件全栈能力</p>
+  <div class="sys-grid fi">
+    <div class="sys-item">
+      <h4>硬件设备层</h4>
+      <p>岸桥（STS）+ 自动化轨道吊（ASC/ARMG）+ 无人搬运车（AGV/IGV）+ 充电站</p>
+    </div>
+    <div class="sys-item">
+      <h4>ECS 设备控制系统（自研）</h4>
+      <p>ZPMC 自主研发，已进入国际市场，可与 ABB、TMIEC、西门子竞争高端市场；是码头的"心脏"，调度控制全部自动化装卸设备。</p>
+    </div>
+    <div class="sys-item">
+      <h4>EZ 电控系统（自研）</h4>
+      <p>自动化轨道吊电控核心，首次进入国际自动化码头市场（意大利 VADO），标志 ZPMC 自主电控系统可进军国际高端市场。</p>
+    </div>
+    <div class="sys-item">
+      <h4>VMS 车辆管理系统（自研）</h4>
+      <p>可同时管理100辆以上 AGV/IGV；实时动态优化路径；AGV 在海测交互区作业时可自动充电，节约充电时间。</p>
+    </div>
+    <div class="sys-item">
+      <h4>岸桥感知系统（自研）</h4>
+      <p>SDS（吊具检测）+ TDS（目标检测）+ SPSS（船型扫描）三套集成系统，精确定位集装箱，大幅提升岸桥效率与安全性。</p>
+    </div>
+    <div class="sys-item">
+      <h4>S.E.C.T.I. 项目管理</h4>
+      <p>仿真→仿真调试→建造调试→测试→整合，五阶段自动化码头项目管理方法论，提高项目交付效率，降低不确定性风险。</p>
+    </div>
+  </div>
+
+  <p class="sub-title fi">▸ 标志性已交付项目</p>
+  <div class="proj-grid fi">
+    <div class="proj-card">
+      <div class="proj-card-head"><h3>上海洋山四期</h3><span class="badge">全球最大</span></div>
+      <div class="proj-card-body"><ul>
+        <li>全球规模最大、自动化程度最高的全自动化码头之一</li>
+        <li>26台双小车岸桥 + 119台自动化轨道吊 + 135台 AGV</li>
+        <li>设计年吞吐量630万TEU，7个泊位，岸线2350m</li>
+        <li>全国唯一"全中国芯"：TOS由上港集团研发，ECS由ZPMC研发</li>
+        <li>全球首次将5G技术应用于港口超远程控制（30/100km外精准操控）</li>
+        <li>2021年吞吐570万TEU，助力上海港连续12年集装箱吞吐量全球第一</li>
+      </ul></div>
+    </div>
+    <div class="proj-card">
+      <div class="proj-card-head"><h3>阿布扎比哈里发港二期</h3><span class="badge">ZPMC最大合作</span></div>
+      <div class="proj-card-body"><ul>
+        <li>振华重工与中远海运集团合作以来最大的项目</li>
+        <li>32台自动化轨道吊（重箱24台+空箱8台）</li>
+        <li>全套堆场控制系统+门禁+智能闸口+集卡RFID系统</li>
+        <li>年处理能力240万TEU，3个泊位，岸线1200m，水深18m</li>
+        <li>首个自主研发全功能小车ARMG、首个剪式上架项目</li>
+      </ul></div>
+    </div>
+    <div class="proj-card">
+      <div class="proj-card-head"><h3>意大利 VADO 自动化码头</h3><span class="badge">欧洲首个</span></div>
+      <div class="proj-card-body"><ul>
+        <li>意大利首个拥有全自动化堆场的港口</li>
+        <li>4台半自动化岸桥 + 14台自动化轨道吊</li>
+        <li>年吞吐量90万TEU，水深16+m，岸线700m</li>
+        <li>ZPMC自主研发EZ电控系统首次进入国际市场</li>
+      </ul></div>
+    </div>
+    <div class="proj-card">
+      <div class="proj-card-head"><h3>广州南沙四期</h3><span class="badge">全球首创IGV</span></div>
+      <div class="proj-card-body"><ul>
+        <li>粤港澳大湾区几何中心，全球首例"江海联运"自动化码头</li>
+        <li>全球首个采用无驾驶IGV（L4级）的全自动化码头</li>
+        <li>北斗+激光+视觉融合定位，无磁钉导航，精准定位</li>
+        <li>4个10万吨级泊位+12驳船泊位，设计年吞吐490万TEU</li>
+        <li>全球首创单小车自动化岸桥+堆场平行岸线布局工艺</li>
+      </ul></div>
+    </div>
+    <div class="proj-card">
+      <div class="proj-card-head"><h3>青岛自动化码头（QAT）</h3><span class="badge">亚洲首个</span></div>
+      <div class="proj-card-body"><ul>
+        <li>亚洲首个真正意义上的全自动化集装箱码头</li>
+        <li>6个泊位，岸线2088m，年通过能力520万TEU</li>
+        <li>岸桥单机作业效率超40自然箱/小时，当前全球第一</li>
+        <li>TOS+ECS双系统保障全智能化作业</li>
+        <li>VMS同时管理100辆以上AGV，全自动路径规划</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- SOURCES -->
+<div class="sources" id="sources">
+  <h2>参考来源 · References</h2>
+  <div class="src-grid">
+    <div class="src-item"><div class="src-n">01</div><div><div class="src-name">《岸桥产品图册》</div><div class="src-meta">岸桥产品图册.pdf · 第1–9页 · ZPMC 2022</div></div></div>
+    <div class="src-item"><div class="src-n">02</div><div><div class="src-name">《场桥产品图册》</div><div class="src-meta">场桥产品图册.pdf · 第1–7页 · ZPMC 2022</div></div></div>
+    <div class="src-item"><div class="src-n">03</div><div><div class="src-name">《散货产品图册》</div><div class="src-meta">散货产品图册.pdf · 第1–11页 · ZPMC 2022</div></div></div>
+    <div class="src-item"><div class="src-n">04</div><div><div class="src-name">《散货码头总承包》</div><div class="src-meta">散货码头总承包定稿1_0_20220609_.pdf · 第1–5页</div></div></div>
+    <div class="src-item"><div class="src-n">05</div><div><div class="src-name">《流机产品图册》</div><div class="src-meta">流机产品图册定稿1_0_20220617_.pdf · 第1–5页</div></div></div>
+    <div class="src-item"><div class="src-n">06</div><div><div class="src-name">《内河产品图册》</div><div class="src-meta">内河产品图册定稿_20220606_.pdf · 第1–5页</div></div></div>
+    <div class="src-item"><div class="src-n">07</div><div><div class="src-name">《海工产品图册》</div><div class="src-meta">海工产品图册定稿8_0_20220701_.pdf · 第1–22页</div></div></div>
+    <div class="src-item"><div class="src-n">08</div><div><div class="src-name">《自动化码头产品图册》</div><div class="src-meta">自动化码头产品图册.pdf · 第1–11页</div></div></div>
+  </div>
+</div>
+
+<footer>
+  <p>振华重工集团 · ZPMC Product Overview · 整理自2022年产品图册</p>
+  <p class="warn">⚠ 注意：本文档内容均来自2022年6–7月印制的产品宣传图册，不代表公司最新产品线。海工与自动化码头板块迭代较快，建议入职后向内部获取最新版资料。</p>
+</footer>
+
+<script>
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('v'); });
+}, { threshold: 0.07 });
+document.querySelectorAll('.fi').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
